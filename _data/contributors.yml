@@ -116,6 +116,12 @@
   - Nemocas/AbstractAlgebra.jl
   - oscar-system/Oscar.jl
   - thofma/Hecke.jl
+- name: Stewart Breier
+  email: 46344385+Salmon-Benedict@users.noreply.github.com
+  github: Salmon-Benedict
+  status: active
+  repos:
+  - thofma/Hecke.jl
 - name: Thomas Breuer
   affiliation: RWTH Aachen University
   email: thomas.breuer@math.rwth-aachen.de
@@ -186,6 +192,12 @@
   website: https://page.math.tu-berlin.de/~comaneci/
   status: retired
   repos: []
+- name: Edgar Costa
+  email: edgarc@mit.edu
+  github: edgarcosta
+  status: active
+  repos:
+  - oscar-system/Oscar.jl
 - name: Wolfram Decker
   affiliation: University of Kaiserslautern-Landau
   email: wolfram.decker@rptu.de
@@ -497,7 +509,7 @@
   email: jordan@math.tu-berlin.de
   github: alexej-jordan
   website: https://www.tu.berlin/dmg/ueber-uns/team
-  status: active
+  status: retired
   repos:
   - oscar-system/Oscar.jl
 - name: Michael Joswig
@@ -531,6 +543,7 @@
   website: https://lkastner.github.io/
   status: active
   repos:
+  - Nemocas/AbstractAlgebra.jl
   - oscar-system/Oscar.jl
 - name: Aaruni Kaushik
   affiliation: University of Kaiserslautern-Landau
@@ -625,6 +638,7 @@
   status: active
   repos:
   - Nemocas/AbstractAlgebra.jl
+  - thofma/Hecke.jl
 - name: Zhi Ming Long
   email: 132650117+long-zm123@users.noreply.github.com
   github: long-zm123
@@ -688,7 +702,7 @@
   email: mikelis.emils.mikelsons@gmail.com
   github: emikelsons
   website: https://github.com/emikelsons
-  status: active
+  status: retired
   repos:
   - Nemocas/AbstractAlgebra.jl
   - Nemocas/Nemo.jl
@@ -1011,7 +1025,7 @@
   email: hans.schoenemann@math.rptu.de
   github: hannes14
   website: https://math.rptu.de/ags/agag/personen/mitglieder
-  status: active
+  status: retired
   repos:
   - oscar-system/Oscar.jl
   - oscar-system/Singular.jl
@@ -1171,6 +1185,7 @@
   - Nemocas/AbstractAlgebra.jl
   - Nemocas/Nemo.jl
   - algebraic-solving/AlgebraicSolving.jl
+  - oscar-system/Oscar.jl
 - name: Lena Weis
   affiliation: TU Berlin
   email: weis@math.tu-berlin.de
